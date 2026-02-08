@@ -1,0 +1,51 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI}
+body{background:#0f172a;color:#fff}
+
+.login-body{display:flex;align-items:center;justify-content:center;height:100vh}
+.login-card{background:#111827;padding:25px;border-radius:16px;width:320px;text-align:center}
+.login-card input{width:100%;padding:12px;margin:8px 0;border-radius:12px;border:none;background:#0b1220;color:#fff}
+.login-card button{width:100%;padding:12px;border-radius:12px;background:#22c55e;border:none}
+.hint{font-size:12px;margin-top:10px;color:#94a3b8}
+
+.app-header{display:flex;justify-content:space-between;padding:15px;background:#111827}
+.logout{background:#ef4444;border:none;color:#fff;padding:8px 12px;border-radius:10px}
+
+.main{display:grid;grid-template-columns:2fr 1fr;gap:12px;padding:12px}
+@media(max-width:900px){.main{grid-template-columns:1fr}}
+
+.parking{background:#111827;padding:12px;border-radius:16px}
+.slots{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}
+
+.slot{
+  background:#0b1220;height:85px;border-radius:14px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:13px;border:2px solid #1f2937
+}
+.slot.full{border-color:#22c55e}
+.slot.hide{display:none}
+
+.panel{background:#111827;padding:12px;border-radius:16px;display:flex;flex-direction:column;gap:10px}
+
+input,select{padding:12px;border-radius:12px;border:none;background:#0b1220;color:#fff}
+
+.btn{padding:12px;border-radius:14px;border:none;font-weight:bold}
+.green{background:#22c55e}
+.orange{background:#f97316}
+.red{background:#ef4444;color:#fff}
+.blue{background:#38bdf8}
+
+.admin{background:#020617;padding:10px;border-radius:12px;margin-top:10px}
+
+.modal{
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,.7);display:none;align-items:flex-end
+}
+.modal.show{display:flex}
+.modal-content{
+  background:#111827;width:100%;padding:20px;border-radius:20px 20px 0 0
+}
+
+@media print{
+ body *{visibility:hidden}
+ .modal-content,.modal-content *{visibility:visible}
+}

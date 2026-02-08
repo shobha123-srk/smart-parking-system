@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Smart Parking</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="app-header">
+  <h2>🚗 Smart Parking</h2>
+  <button class="logout" onclick="logout()">Logout</button>
+</header>
+
+<div class="main">
+
+  <!-- LEFT -->
+  <div class="parking">
+    <select id="floorSelect"></select>
+    <div id="slots" class="slots"></div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="panel">
+
+    <input id="carNumber" placeholder="Car Number">
+    <select id="slotSelect"></select>
+    <input id="searchCar" placeholder="Search car">
+
+    <button class="btn green" onclick="parkCar()">Park</button>
+    <button class="btn orange" onclick="exitCar()">Exit</button>
+
+    <h3>🧪 Slot Controls</h3>
+    <button class="btn blue" onclick="fillAllSlots()">Fill All Slots</button>
+    <button class="btn green" onclick="showAllSlots()">Show All Slots</button>
+    <button class="btn orange" onclick="showOnlyFilled()">Show Only Filled</button>
+    <button class="btn red" onclick="showOnlyEmpty()">Show Only Empty</button>
+
+    <div id="adminPanel" class="admin">
+      <h3>👮 Admin Panel</h3>
+      <p>Total Revenue: ₹<span id="revenue">0</span></p>
+      <button class="btn blue" onclick="downloadCSV()">Download CSV</button>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- RECEIPT -->
+<div class="modal" id="receiptModal">
+  <div class="modal-content">
+    <h3>🧾 Receipt</h3>
+    <div id="receiptData"></div>
+    <button class="btn green" onclick="window.print()">Print</button>
+    <button class="btn red" onclick="closeReceipt()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
